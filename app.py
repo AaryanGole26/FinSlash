@@ -37,6 +37,7 @@ st.markdown("""<style>
 .v-APPROVE{background:#0a6b1a}.v-REFER{background:#8a5200}.v-DECLINE{background:#a82223}
 [data-testid="stMetricValue"]{font-variant-numeric:tabular-nums;font-size:1.55rem}
 [data-testid="stMetricLabel"] p{color:#5b6577}
+[data-testid="stMetricLabel"] p,[data-testid="stMetricValue"] *{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.25}
 </style>""", unsafe_allow_html=True)
 
 

@@ -511,20 +511,17 @@ def page_ledger():
 
 def page_tested():
     m = metrics()
-    v, a, g, q = m["v1_audit"], m["v1"], m["auc_gain"], m["conformal"]
+    a, g, q = m["v1"], m["auc_gain"], m["conformal"]
     b = m["v2"]
     st.title("How it was tested")
-    st.subheader("What version 1 was really doing")
-    st.write(f"On {v['candidates']} candidates, version 1's answer matched the credit history column {v['same_as_credit_history']} times out of {v['candidates']}. Setting every income to zero changed "
-             f"{v['candidates'] - v['same_with_zero_income']} decisions. And all {v['history_missing_approved']} people whose history was missing were approved, because blanks were filled in as good.")
-    st.write("That is why version 2 puts real affordability rules first and uses the model only as a second opinion.")
-    st.subheader("The two models on the same held-out data")
+    st.write("Real affordability rules decide first. The model is a second opinion, and these are its results on past decisions it had not seen.")
+    st.subheader("Against two simpler methods")
     st.dataframe(pd.DataFrame([
-        {"Measure": "Ranks an approved file above a rejected one (AUC)", "Version 1": f"{a['auc']:.3f}", "Version 2": f"{b['auc']:.3f}", "Credit history alone": f"{m['history_only']['auc']:.3f}", "Better is": "higher"},
-        {"Measure": "Accuracy", "Version 1": f"{100 * a['accuracy']:.1f}%", "Version 2": f"{100 * b['accuracy']:.1f}%", "Credit history alone": f"{100 * m['history_only']['accuracy']:.1f}%", "Better is": "higher"},
-        {"Measure": "Accuracy, both outcomes counted equally", "Version 1": f"{100 * a['balanced_accuracy']:.1f}%", "Version 2": f"{100 * b['balanced_accuracy']:.1f}%", "Credit history alone": f"{100 * m['history_only']['balanced_accuracy']:.1f}%", "Better is": "higher"},
-        {"Measure": "Error in the score (Brier)", "Version 1": f"{a['brier']:.3f}", "Version 2": f"{b['brier']:.3f}", "Credit history alone": "", "Better is": "lower"}]), hide_index=True, width="stretch")
-    st.caption(f"{m['folds']} held-out folds over {m['rows']} past decisions. The AUC gain is {g['mean']:+.3f}, with a 95% range of {g['low']:+.4f} to {g['high']:+.4f} (p = {g['p']:.3f}): "
+        {"Measure": "Ranks an approved file above a rejected one (AUC)", "Logistic regression": f"{a['auc']:.3f}", "FinSlash model": f"{b['auc']:.3f}", "Credit history alone": f"{m['history_only']['auc']:.3f}", "Better is": "higher"},
+        {"Measure": "Accuracy", "Logistic regression": f"{100 * a['accuracy']:.1f}%", "FinSlash model": f"{100 * b['accuracy']:.1f}%", "Credit history alone": f"{100 * m['history_only']['accuracy']:.1f}%", "Better is": "higher"},
+        {"Measure": "Accuracy, both outcomes counted equally", "Logistic regression": f"{100 * a['balanced_accuracy']:.1f}%", "FinSlash model": f"{100 * b['balanced_accuracy']:.1f}%", "Credit history alone": f"{100 * m['history_only']['balanced_accuracy']:.1f}%", "Better is": "higher"},
+        {"Measure": "Error in the score (Brier)", "Logistic regression": f"{a['brier']:.3f}", "FinSlash model": f"{b['brier']:.3f}", "Credit history alone": "", "Better is": "lower"}]), hide_index=True, width="stretch")
+    st.caption(f"{m['folds']} held-out folds over {m['rows']} past decisions. The AUC gain over logistic regression is {g['mean']:+.3f}, with a 95% range of {g['low']:+.4f} to {g['high']:+.4f} (p = {g['p']:.3f}): "
                "likely real, but this dataset is too small to be certain. Always approving would score "
                f"{100 * m['approved_share']:.1f}% accuracy.")
     c = st.columns(2, gap="large")

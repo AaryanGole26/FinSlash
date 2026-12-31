@@ -49,15 +49,15 @@ Income, loan amount and term are enough to start. Everything else sharpens the a
 
 ## Tested, with the numbers
 
-Version 1 turned out to be copying one column. On all 367 candidates its answer matched `Credit_History`, and setting every income to zero changed nothing.
+The model against a plain logistic regression, on 614 past decisions with 100 held-out folds.
 
-| On the same held-out folds | Version 1 | Version 2 |
+| On the same held-out folds | Logistic regression | FinSlash model |
 |---|---|---|
 | Ranking quality (AUC) | 0.730 | 0.781 |
 | Accuracy | 80.9% | 81.9% |
 | Score error (Brier, lower is better) | 0.155 | 0.144 |
 
-The AUC gain is +0.051, with a 95% range of -0.0004 to +0.103 (p = 0.052): likely real, on a dataset too small to be certain. Rebuild these with `python scripts/evaluate.py`.
+The gain in AUC is +0.051, with a 95% range of -0.0004 to +0.103 (p = 0.052): likely real, on a dataset too small to be certain. Rebuild these with `python scripts/evaluate.py`.
 
 ```bash
 pip install -r requirements-dev.txt

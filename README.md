@@ -2,6 +2,8 @@
 
 **Drop in any file. Get loan decisions with the reasons attached.**
 
+[Live app](https://finslash-3jt.streamlit.app/) · [Portfolio](https://aaryan-gole.netlify.app/#project-3) · [Demo video](https://aaryan-gole.netlify.app/assets/videos/finslash-demo.mp4)
+
 FinSlash reads loan applications from almost any format, checks them against real lending rules, and says approve, decline or send to a person. When the answer is no, it works out the smallest change that would make it a yes. Built by the 3JT Team.
 
 ## What it does
@@ -86,6 +88,10 @@ finslash/ledger.py     hash-chained decisions
 tests/                 the test suite
 ```
 
+## Built with
+
+Python, Streamlit, scikit-learn, pandas, NumPy, SciPy, Altair, pdfplumber and Tesseract.
+
 ## Licence
 
-MIT.
+MIT. See [LICENSE](LICENSE).

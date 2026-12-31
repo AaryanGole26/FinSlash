@@ -1,0 +1,75 @@
+{
+  "rows": 614,
+  "approved_share": 0.6872964169381107,
+  "folds": 100,
+  "v1": {
+    "accuracy": 0.8087,
+    "balanced_accuracy": 0.7057,
+    "auc": 0.7295,
+    "brier": 0.1547
+  },
+  "v2": {
+    "accuracy": 0.8194,
+    "balanced_accuracy": 0.7303,
+    "auc": 0.7809,
+    "brier": 0.1444
+  },
+  "history_only": {
+    "accuracy": 0.8093,
+    "balanced_accuracy": 0.705,
+    "auc": 0.705,
+    "brier": null
+  },
+  "auc_gain": {
+    "mean": 0.0514,
+    "low": -0.0004,
+    "high": 0.1033,
+    "p": 0.0516
+  },
+  "v1_audit": {
+    "candidates": 367,
+    "same_as_credit_history": 367,
+    "same_with_zero_income": 367,
+    "history_missing": 29,
+    "history_missing_approved": 29
+  },
+  "conformal": {
+    "target": 0.9,
+    "approved_covered": 0.9075,
+    "rejected_covered": 0.9056,
+    "undecided_share": 0.5232
+  },
+  "calibration": [
+    {
+      "score": 0.1466,
+      "approved": 0.1165,
+      "n": 103.0
+    },
+    {
+      "score": 0.7018,
+      "approved": 0.7157,
+      "n": 102.0
+    },
+    {
+      "score": 0.7749,
+      "approved": 0.8131,
+      "n": 107.0
+    },
+    {
+      "score": 0.7833,
+      "approved": 0.7732,
+      "n": 97.0
+    },
+    {
+      "score": 0.8287,
+      "approved": 0.8365,
+      "n": 104.0
+    },
+    {
+      "score": 0.912,
+      "approved": 0.8713,
+      "n": 101.0
+    }
+  ],
+  "model_fingerprint": "e15aa9fdd9f6"
+}

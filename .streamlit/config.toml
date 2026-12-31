@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f5f9"
+textColor = "#14213a"
+borderColor = "#dde3ec"
+baseRadius = "0.35rem"
+showWidgetBorder = true
+font = "'Public Sans':https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "'Familjen Grotesk':https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&display=swap, sans-serif"
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#14213a"
+secondaryBackgroundColor = "#1f3052"
+textColor = "#eef2f9"
+borderColor = "#33476e"
+primaryColor = "#f47230"
+
+[server]
+maxUploadSize = 100
+
+[browser]
+gatherUsageStats = false

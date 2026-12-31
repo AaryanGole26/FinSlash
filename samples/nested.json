@@ -1,0 +1,233 @@
+{
+ "batch": "demo",
+ "applications": [
+  {
+   "applicationId": "FS-2601",
+   "applicant": {
+    "name": "Meera Kulkarni",
+    "age": 34,
+    "employment": {
+     "type": "Salaried",
+     "monthlyIncome": 82000
+    }
+   },
+   "loan": {
+    "amount": 5000000,
+    "tenureYears": 15,
+    "purpose": "Home"
+   },
+   "bureau": {
+    "creditScore": 781
+   }
+  },
+  {
+   "applicationId": "FS-2602",
+   "applicant": {
+    "name": "Omkar Rao",
+    "age": 40,
+    "employment": {
+     "type": "Salaried",
+     "monthlyIncome": 69500.0
+    }
+   },
+   "loan": {
+    "amount": 355000.0,
+    "tenureYears": 4,
+    "purpose": "Personal"
+   },
+   "bureau": {
+    "creditScore": 779
+   }
+  },
+  {
+   "applicationId": "FS-2603",
+   "applicant": {
+    "name": "Imran Shaikh",
+    "age": 25,
+    "employment": {
+     "type": "Salaried",
+     "monthlyIncome": 99000.0
+    }
+   },
+   "loan": {
+    "amount": 1095000.0,
+    "tenureYears": 3,
+    "purpose": "Personal"
+   },
+   "bureau": {
+    "creditScore": 816
+   }
+  },
+  {
+   "applicationId": "FS-2604",
+   "applicant": {
+    "name": "Sameer Patil",
+    "age": 39,
+    "employment": {
+     "type": "Salaried",
+     "monthlyIncome": 56500.0
+    }
+   },
+   "loan": {
+    "amount": 5250000.0,
+    "tenureYears": 20,
+    "purpose": "Home"
+   },
+   "bureau": {
+    "creditScore": 768
+   }
+  },
+  {
+   "applicationId": "FS-2605",
+   "applicant": {
+    "name": "Divya Menon",
+    "age": 29,
+    "employment": {
+     "type": "Self-employed",
+     "monthlyIncome": 82000.0
+    }
+   },
+   "loan": {
+    "amount": 4750000.0,
+    "tenureYears": 20,
+    "purpose": "Home"
+   },
+   "bureau": {
+    "creditScore": 809
+   }
+  },
+  {
+   "applicationId": "FS-2606",
+   "applicant": {
+    "name": "Yash Singh",
+    "age": 56,
+    "employment": {
+     "type": "Salaried",
+     "monthlyIncome": 79500.0
+    }
+   },
+   "loan": {
+    "amount": 1800000.0,
+    "tenureYears": 15,
+    "purpose": "Home"
+   },
+   "bureau": {
+    "creditScore": 754
+   }
+  },
+  {
+   "applicationId": "FS-2607",
+   "applicant": {
+    "name": "Vikram Pillai",
+    "age": 39,
+    "employment": {
+     "type": "Government",
+     "monthlyIncome": 63000.0
+    }
+   },
+   "loan": {
+    "amount": 2750000.0,
+    "tenureYears": 20,
+    "purpose": "Home"
+   },
+   "bureau": {
+    "creditScore": 677
+   }
+  },
+  {
+   "applicationId": "FS-2608",
+   "applicant": {
+    "name": "Vikram Das",
+    "age": 44,
+    "employment": {
+     "type": "Salaried",
+     "monthlyIncome": 89500.0
+    }
+   },
+   "loan": {
+    "amount": 2150000.0,
+    "tenureYears": 20,
+    "purpose": "Home"
+   },
+   "bureau": {
+    "creditScore": 806
+   }
+  },
+  {
+   "applicationId": "FS-2609",
+   "applicant": {
+    "name": "Fatima Singh",
+    "age": 38,
+    "employment": {
+     "type": "Self-employed",
+     "monthlyIncome": 164000.0
+    }
+   },
+   "loan": {
+    "amount": 1355000.0,
+    "tenureYears": 4,
+    "purpose": "Personal"
+   },
+   "bureau": {
+    "creditScore": 762
+   }
+  },
+  {
+   "applicationId": "FS-2610",
+   "applicant": {
+    "name": "Pooja Khan",
+    "age": 51,
+    "employment": {
+     "type": "Salaried",
+     "monthlyIncome": 67000.0
+    }
+   },
+   "loan": {
+    "amount": 585000.0,
+    "tenureYears": 7,
+    "purpose": "Vehicle"
+   },
+   "bureau": {
+    "creditScore": 803
+   }
+  },
+  {
+   "applicationId": "FS-2611",
+   "applicant": {
+    "name": "Leela Fernandes",
+    "age": 42,
+    "employment": {
+     "type": "Self-employed",
+     "monthlyIncome": 76500.0
+    }
+   },
+   "loan": {
+    "amount": 7900000.0,
+    "tenureYears": 20,
+    "purpose": "Home"
+   },
+   "bureau": {
+    "creditScore": 756
+   }
+  },
+  {
+   "applicationId": "FS-2612",
+   "applicant": {
+    "name": "Rohan Thakur",
+    "age": 31,
+    "employment": {
+     "type": "Salaried",
+     "monthlyIncome": 64000
+    }
+   },
+   "loan": {
+    "amount": 720000,
+    "tenureYears": 5,
+    "purpose": "Personal"
+   },
+   "bureau": {
+    "creditScore": 748
+   }
+  }
+ ]
+}

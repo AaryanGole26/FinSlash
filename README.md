@@ -1,104 +1,93 @@
-# FinSlash - AI-powered Loan Approval Dashboard
+# FinSlash
 
-## 📋 Overview
+**Drop in any file. Get loan decisions with the reasons attached.**
 
-FinSlash is an AI-driven loan approval dashboard that leverages machine learning to make loan decisions faster, smarter, and more transparent. Built by the 3JT Team, this application provides financial institutions with a user-friendly interface to analyze loan applicants and make data-driven approval decisions.
+FinSlash reads loan applications from almost any format, checks them against real lending rules, and says approve, decline or send to a person. When the answer is no, it works out the smallest change that would make it a yes. Built by the 3JT Team.
 
-## 📸 Screenshots
+![Applications page](ss/Dashboard.png)
 
-### About Us Page
-![About Us Page](ss/AboutUs.png)
+## What it does
 
-### Dashboard
-![Dashboard](ss/Dashboard.png)
+| Feature | What you get |
+|---|---|
+| **Any-format intake** | CSV, TSV, Excel (.xlsx, .xls), OpenDocument, JSON, JSON Lines, XML, HTML, YAML, Parquet, Feather, Stata, SQLite, PDF, Word, RTF, email, plain letters, photos and scans, and zips of these. Files are recognised by content, not extension. |
+| **Unit sense** | Reads `₹12,50,000`, `1.2 lakh`, `12 LPA`, `20 yrs` and `1.234,56`. Turns yearly income into monthly. Every conversion is listed, and you can correct any column. |
+| **Real-life rules** | 20+ checks: credit score, EMI load, rate-rise test, RBI loan-to-value caps, age at loan end, job tenure, bounced EMIs, days past due, enquiries, card use, savings, tax returns, property papers, KYC, and declared income against the bank statement. |
+| **Path to Yes** | The smallest change that gets approved: a smaller loan, a different term, a co-applicant or closing a loan. Each suggestion is re-run through the whole engine before it is shown. |
+| **Shock Lab** | Plays the household's next five years 2,000 times with job loss, hospital bills and rate moves, and shows how far income can fall before it breaks. |
+| **Stack Radar** | Links applications that share a phone, PAN, email, address, property or finances. In the demo, three loans that each look safe at 33% of income come to 82% together. |
+| **Bias Mirror** | Re-runs every applicant with gender, marital status, education and area swapped, then checks approval rates and stand-in variables. |
+| **Portfolio** | Picks the best set of loans for a budget with integer programming, and simulates a 1-in-100 bad outcome. |
+| **Decision ledger** | Final decisions and overrides in a hash chain. Editing, removing or reordering an entry breaks it. |
+| **Memo and letter** | A printable decision memo, and a plain letter to the applicant with the real reasons. |
 
-## ✨ Features
+![One applicant](ss/Applicant.png)
 
-- **AI-powered Loan Predictions**: Uses logistic regression to predict loan approval outcomes
-- **Interactive Dashboard**: Visualize applicant data with comprehensive charts and graphs
-- **Batch Processing**: Upload candidate CSV files for bulk prediction
-- **Beautiful UI**: Clean, responsive design with intuitive navigation
-- **Data Visualization**: Income comparison, property area analysis, and repayment schedules
+## Run it
 
-## 🚀 Getting Started
+```bash
+git clone https://github.com/AaryanGole26/FinSlash.git
+cd FinSlash
+pip install -r requirements.txt
+streamlit run app.py
+```
 
-### Prerequisites
+Python 3.11 or newer. Reading photos and scans also needs [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html). On Streamlit Community Cloud, `packages.txt` installs it.
 
-- Python 3.7+
-- pip
+The app opens with 80 made-up applicants. `samples/` has one file per format to try.
 
-### Installation
+## What it needs
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AaryanGole26/FinSlash.git
-   cd finslash
-   ```
+Income, loan amount and term are enough to start. Everything else sharpens the answer. A missing fact is listed as something to verify and is never assumed to be fine.
 
-2. Install required packages:
-   ```bash
-   pip install -r requirements.txt
-   ```
+## How the decision is made
 
-3. Run the application:
-   ```bash
-   streamlit run app.py
-   ```
+1. **Rules first.** Any failed hard rule means decline. Any doubt means a person looks at it.
+2. **Model second.** A gradient-boosted model, trained on 614 past decisions, scores how closely a file matches past approvals. It can ask for a human look. It cannot decline anyone, and it stays silent on loans unlike its training data.
+3. **Two guarantees in the model.** A clean credit history never lowers the score, and neither does asking for less.
+4. **Reasons always.** Model scores are explained with exact Shapley values, computed over every combination of inputs.
 
-4. Open your browser and navigate to:
-   ```
-   http://localhost:8501
-   ```
+## Tested, with the numbers
 
-## 📊 Data Requirements
+Version 1 turned out to be copying one column. On all 367 candidates its answer matched `Credit_History`, and setting every income to zero changed nothing.
 
-The application expects two CSV files:
+| On the same held-out folds | Version 1 | Version 2 |
+|---|---|---|
+| Ranking quality (AUC) | 0.730 | 0.781 |
+| Accuracy | 80.9% | 81.9% |
+| Score error (Brier, lower is better) | 0.155 | 0.144 |
 
-1. `train.csv` - Used to train the model (already included)
-2. `candidates.csv` - Contains applicant data for prediction (to be uploaded by user)
+The AUC gain is +0.051, with a 95% range of -0.0004 to +0.103 (p = 0.052): likely real, on a dataset too small to be certain. Rebuild these with `python scripts/evaluate.py`.
 
-### CSV Format
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
 
-Your `candidates.csv` file should include the following columns:
+## Limits
 
-- Loan_ID
-- Gender (Male/Female)
-- Married (Yes/No)
-- Dependents (0, 1, 2, 3+)
-- Education (Graduate/Not Graduate)
-- Self_Employed (Yes/No)
-- ApplicantIncome
-- CoapplicantIncome
-- LoanAmount
-- Loan_Amount_Term
-- Credit_History (1.0 = good, 0.0 = bad)
-- Property_Area (Urban/Semiurban/Rural)
+- The training data records who was approved, not who repaid. No score here is a chance of repayment.
+- Default risk comes from a simulation with stated assumptions. It ranks households by fragility and is not fitted to real defaults.
+- Loan-to-value caps, the 90-day default rule and KYC follow RBI rules. Other limits are common lender practice or FinSlash settings. Each check says which, and the main ones can be changed in the sidebar.
+- It supports a lending decision. It does not replace a credit officer or a bureau report.
 
-## 💡 Usage
+## Layout
 
-1. Navigate to the dashboard page
-2. Upload your `candidates.csv` file
-3. Select a loan applicant from the dropdown
-4. View the prediction and detailed analysis
-5. Explore the visualizations for deeper insights
+```
+app.py                 the interface
+finslash/ingest.py     any file to one table
+finslash/schema.py     field names, header matching, units
+finslash/policy.py     rules and the decision
+finslash/model.py      model, exact Shapley values, conformal sets
+finslash/paths.py      Path to Yes
+finslash/stress.py     Shock Lab
+finslash/links.py      Stack Radar
+finslash/fairness.py   Bias Mirror
+finslash/portfolio.py  budget allocation and loss simulation
+finslash/ledger.py     hash-chained decisions
+tests/                 the test suite
+```
 
-## 🛠️ Technology Stack
+## Licence
 
-- **Frontend**: Streamlit, HTML, CSS
-- **Backend**: Python
-- **Data Analysis**: Pandas
-- **Visualization**: Matplotlib, Seaborn
-- **Machine Learning**: Scikit-learn (Logistic Regression)
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
-## Contact
-
-[![GitHub - AaryanGole26](https://img.shields.io/badge/GitHub%20-%23AaryanGole26-%2300A6A6?style=for-the-badge)](https://github.com/AaryanGole26)
-[![Repository - FinSlash](https://img.shields.io/badge/Repository%20-%23FinSlash-%2300A6A6?style=for-the-badge)](https://github.com/AaryanGole26/FinSlash)
-
-> "Lending made simple. Decisions made smart."
+MIT.

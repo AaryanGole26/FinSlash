@@ -1,0 +1,13 @@
+Application No;Applicant Name;Gender;Age;Marital Status;Dependents;Education;Employment Type;Years in Job;Monthly Income (₹);Co-applicant Income (₹);Loan Purpose;Loan Amount;Tenure (Years);Interest Rate;Property Value;Property Area;CIBIL Score;Existing EMI;Credit Utilisation %;EMI Bounces;Credit Enquiries;Max DPD;Monthly Expenses;Savings;Average Monthly Credits;Health Insurance;KYC;Title Clear;ITR Years;Mobile;PAN
+FS-2601;Meera Kulkarni;Female;34;Married;1;Graduate;Salaried;6.0;82000;0;Home;5000000;15;8.9;6800000;Urban;781;6500;22;0;1;0;24000;420000;81500;Yes;Complete;Yes;;9000010000;ZZZPZ1000Q
+FS-2602;Omkar Rao;Male;40;Married;0;Graduate;Salaried;3.9;69500.0;0.0;Personal;355000.0;4;13.6;;Urban;779;0.0;36;0;4;0;17000.0;417000.0;65700.0;Yes;Complete;;;9000010137;ZZZPZ1007Q
+FS-2603;Imran Shaikh;Male;25;Single;0;Graduate;Salaried;4.0;99000.0;0.0;Personal;1095000.0;3;13.99;;Semiurban;816;0.0;23;0;0;0;26500.0;540000.0;93600.0;No;Complete;;;9000010274;ZZZPZ1014Q
+FS-2604;Sameer Patil;Male;39;Single;3;Graduate;Salaried;2.1;56500.0;38000.0;Home;5250000.0;20;9.69;6050000.0;Semiurban;768;3000.0;64;0;0;0;25000.0;350000.0;91400.0;No;Complete;Yes;;9000010411;ZZZPZ1021Q
+FS-2605;Divya Menon;Female;29;Married;1;Graduate;Self-employed;3.2;82000.0;0.0;Home;4750000.0;20;9.03;6450000.0;Rural;809;7000.0;31;0;1;0;21000.0;438000.0;84500.0;No;Complete;Yes;7.0;9000010548;ZZZPZ1028Q
+FS-2606;Yash Singh;Male;56;Single;3;Not Graduate;Salaried;5.6;79500.0;0.0;Home;1800000.0;15;9.13;2100000.0;Semiurban;754;0.0;11;1;1;0;20500.0;641000.0;83000.0;No;Complete;Yes;;9000010685;ZZZPZ1035Q
+FS-2607;Vikram Pillai;Male;39;Married;0;Graduate;Government;7.8;63000.0;29000.0;Home;2750000.0;20;8.83;4700000.0;Semiurban;677;9300.0;44;0;1;0;32000.0;522000.0;90700.0;Yes;Complete;Yes;;9000010822;ZZZPZ1042Q
+FS-2608;Vikram Das;Male;44;Married;0;Graduate;Salaried;3.1;89500.0;0.0;Home;2150000.0;20;9.25;2750000.0;Urban;806;0.0;43;0;1;0;34000.0;910000.0;88200.0;No;Complete;Yes;;9000010959;ZZZPZ1049Q
+FS-2609;Fatima Singh;Female;38;Married;1;Graduate;Self-employed;6.6;164000.0;0.0;Personal;1355000.0;4;14.83;;Semiurban;762;27600.0;35;0;2;0;50000.0;875000.0;158600.0;No;Complete;;6.0;9000011096;ZZZPZ1056Q
+FS-2610;Pooja Khan;Female;51;Married;2;Not Graduate;Salaried;5.0;67000.0;0.0;Vehicle;585000.0;7;10.86;;Semiurban;803;0.0;26;0;3;0;16000.0;631000.0;64000.0;Yes;Complete;;;9000011233;ZZZPZ1063Q
+FS-2611;Leela Fernandes;Female;42;Married;2;Graduate;Self-employed;5.0;76500.0;61000.0;Home;7900000.0;20;8.61;12800000.0;Semiurban;756;13200.0;23;0;1;0;56000.0;174000.0;130800.0;No;Complete;Yes;6.0;9000011370;ZZZPZ1070Q
+FS-2612;Rohan Thakur;Male;31;Married;0;Graduate;Salaried;3.5;64000;0;Personal;720000;5;12.5;;Semiurban;748;4000;41;0;4;0;17000;150000;63200;Yes;Complete;;;9000054321;ZZZPZ1077Q

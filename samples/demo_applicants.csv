@@ -1,0 +1,81 @@
+Application No,Applicant Name,Gender,Age,Marital Status,Dependents,Education,Employment Type,Years in Job,Monthly Income (₹),Co-applicant Income (₹),Loan Purpose,Loan Amount,Tenure (Years),Interest Rate,Property Value,Property Area,CIBIL Score,Existing EMI,Credit Utilisation %,EMI Bounces,Credit Enquiries,Max DPD,Monthly Expenses,Savings,Average Monthly Credits,Health Insurance,KYC,Title Clear,ITR Years,Mobile,PAN
+FS-2601,Meera Kulkarni,Female,34,Married,1,Graduate,Salaried,6.0,82000,0,Home,5000000,15,8.9,6800000,Urban,781,6500,22,0,1,0,24000,420000,81500,Yes,Complete,Yes,,9000010000,ZZZPZ1000Q
+FS-2602,Omkar Rao,Male,40,Married,0,Graduate,Salaried,3.9,69500.0,0.0,Personal,355000.0,4,13.6,,Urban,779,0.0,36,0,4,0,17000.0,417000.0,65700.0,Yes,Complete,,,9000010137,ZZZPZ1007Q
+FS-2603,Imran Shaikh,Male,25,Single,0,Graduate,Salaried,4.0,99000.0,0.0,Personal,1095000.0,3,13.99,,Semiurban,816,0.0,23,0,0,0,26500.0,540000.0,93600.0,No,Complete,,,9000010274,ZZZPZ1014Q
+FS-2604,Sameer Patil,Male,39,Single,3,Graduate,Salaried,2.1,56500.0,38000.0,Home,5250000.0,20,9.69,6050000.0,Semiurban,768,3000.0,64,0,0,0,25000.0,350000.0,91400.0,No,Complete,Yes,,9000010411,ZZZPZ1021Q
+FS-2605,Divya Menon,Female,29,Married,1,Graduate,Self-employed,3.2,82000.0,0.0,Home,4750000.0,20,9.03,6450000.0,Rural,809,7000.0,31,0,1,0,21000.0,438000.0,84500.0,No,Complete,Yes,7.0,9000010548,ZZZPZ1028Q
+FS-2606,Yash Singh,Male,56,Single,3,Not Graduate,Salaried,5.6,79500.0,0.0,Home,1800000.0,15,9.13,2100000.0,Semiurban,754,0.0,11,1,1,0,20500.0,641000.0,83000.0,No,Complete,Yes,,9000010685,ZZZPZ1035Q
+FS-2607,Vikram Pillai,Male,39,Married,0,Graduate,Government,7.8,63000.0,29000.0,Home,2750000.0,20,8.83,4700000.0,Semiurban,677,9300.0,44,0,1,0,32000.0,522000.0,90700.0,Yes,Complete,Yes,,9000010822,ZZZPZ1042Q
+FS-2608,Vikram Das,Male,44,Married,0,Graduate,Salaried,3.1,89500.0,0.0,Home,2150000.0,20,9.25,2750000.0,Urban,806,0.0,43,0,1,0,34000.0,910000.0,88200.0,No,Complete,Yes,,9000010959,ZZZPZ1049Q
+FS-2609,Fatima Singh,Female,38,Married,1,Graduate,Self-employed,6.6,164000.0,0.0,Personal,1355000.0,4,14.83,,Semiurban,762,27600.0,35,0,2,0,50000.0,875000.0,158600.0,No,Complete,,6.0,9000011096,ZZZPZ1056Q
+FS-2610,Pooja Khan,Female,51,Married,2,Not Graduate,Salaried,5.0,67000.0,0.0,Vehicle,585000.0,7,10.86,,Semiurban,803,0.0,26,0,3,0,16000.0,631000.0,64000.0,Yes,Complete,,,9000011233,ZZZPZ1063Q
+FS-2611,Leela Fernandes,Female,42,Married,2,Graduate,Self-employed,5.0,76500.0,61000.0,Home,7900000.0,20,8.61,12800000.0,Semiurban,756,13200.0,23,0,1,0,56000.0,174000.0,130800.0,No,Complete,Yes,6.0,9000011370,ZZZPZ1070Q
+FS-2612,Rohan Thakur,Male,31,Married,0,Graduate,Salaried,3.5,64000,0,Personal,720000,5,12.5,,Semiurban,748,4000,41,0,4,0,17000,150000,63200,Yes,Complete,,,9000054321,ZZZPZ1077Q
+FS-2613,Farhan Joshi,Male,44,Married,0,Not Graduate,Self-employed,7.8,74500.0,0.0,Home,3900000.0,30,8.97,5800000.0,Semiurban,680,14900.0,39,0,4,0,20000.0,73000.0,80400.0,Yes,Pending,Yes,7.0,9000011644,ZZZPZ1084Q
+FS-2614,Meera Rao,Female,55,Married,2,Not Graduate,Salaried,14.2,86000.0,0.0,Personal,445000.0,3,11.73,,Rural,760,7200.0,45,0,1,0,34500.0,577000.0,92300.0,Yes,Complete,,,9000011781,ZZZPZ1091Q
+FS-2615,Arjun Rao,Male,32,Married,2,Graduate,Salaried,4.6,44000.0,0.0,Home,2050000.0,20,9.03,3150000.0,Rural,776,9100.0,39,0,2,0,14500.0,114000.0,47000.0,No,Complete,Yes,,9000011918,ZZZPZ1098Q
+FS-2616,Kabir Fernandes,Male,29,Single,2,Not Graduate,Self-employed,8.0,58500.0,51000.0,Home,2600000.0,25,9.39,4250000.0,Urban,657,0.0,60,1,5,0,43500.0,421000.0,106500.0,No,Complete,Yes,4.0,9000012055,ZZZPZ1105Q
+FS-2617,Aditya Rao,Male,45,Married,1,Graduate,Salaried,7.2,110000.0,50500.0,Home,4450000.0,15,8.63,5400000.0,Urban,809,9400.0,19,0,1,0,36500.0,1186000.0,147100.0,Yes,Complete,Yes,,9000012192,ZZZPZ1112Q
+FS-2618,Omkar Bose,Male,41,Married,2,Graduate,Contract,7.6,80000.0,50500.0,Vehicle,1825000.0,4,12.59,,Rural,650,0.0,66,2,5,0,33000.0,1374000.0,127700.0,Yes,Complete,,,9000012329,ZZZPZ1119Q
+FS-2619,Harsh Gupta,Male,55,Married,3,Graduate,Salaried,1.0,97500.0,0.0,Vehicle,960000.0,3,11.01,,Urban,779,0.0,40,0,1,0,29000.0,528000.0,96600.0,No,Complete,,,9000012466,ZZZPZ1126Q
+FS-2620,Priya Singh,Female,37,Married,0,Graduate,Salaried,1.6,55500.0,16500.0,Personal,890000.0,4,14.5,,Urban,758,6400.0,22,0,1,0,28000.0,143000.0,75200.0,No,Complete,,,9000012603,ZZZPZ1133Q
+FS-2621,Pooja Patil,Female,24,Single,0,Not Graduate,Government,3.0,54000.0,0.0,Vehicle,525000.0,7,12.61,,Semiurban,747,7700.0,20,0,0,0,20500.0,361000.0,48800.0,Yes,Complete,,,9000012740,ZZZPZ1140Q
+FS-2622,Meera Patil,Female,51,Married,2,Graduate,Self-employed,8.2,184500.0,0.0,Home,4750000.0,20,9.11,6300000.0,Urban,802,12200.0,46,0,1,0,49000.0,1773000.0,167300.0,No,Complete,Yes,5.0,9000012877,ZZZPZ1147Q
+FS-2623,Sameer Bose,Male,49,Married,1,Graduate,Salaried,4.0,140000,0,Personal,1175000.0,4,10.67,,Urban,776,4800.0,28,0,2,0,42000.0,198000.0,71000,Yes,Complete,,2.0,9000013014,ZZZPZ1154Q
+FS-2624,Vikram Patil,Male,37,Married,2,Graduate,Government,6.5,83000.0,49500.0,Home,5800000.0,20,9.27,7750000.0,Urban,691,5400.0,0,0,1,0,49500.0,427000.0,120000.0,No,Complete,Yes,,9000013151,ZZZPZ1161Q
+FS-2625,Dev Joshi,Male,41,Married,2,Graduate,Self-employed,7.6,27500.0,0.0,Personal,295000.0,5,10.91,,Urban,771,1200.0,38,0,0,0,6500.0,228000.0,26900.0,Yes,Complete,,3.0,9000013288,ZZZPZ1168Q
+FS-2626,Divya Khan,Female,39,Married,0,Graduate,Contract,10.0,91500.0,0.0,Home,4500000.0,30,9.43,5450000.0,Urban,735,0.0,5,0,4,0,38000.0,509000.0,86700.0,No,Complete,Yes,,9000013425,ZZZPZ1175Q
+FS-2627,Vikram Kulkarni,Male,37,Married,2,Graduate,Salaried,11.6,31500.0,0.0,Home,1250000.0,15,8.93,1500000.0,Semiurban,600,0.0,98,2,2,0,7000.0,228000.0,30900.0,No,Complete,Yes,,9000013562,ZZZPZ1182Q
+FS-2628,Dev Joshi,Male,52,Married,0,Graduate,Salaried,12.0,73500.0,62500.0,Vehicle,865000.0,3,14.28,,Urban,752,0.0,38,0,3,0,45500.0,1412000.0,141200.0,Yes,Complete,,,9000013699,ZZZPZ1189Q
+FS-2629,Vikram Shaikh,Male,33,Single,1,Graduate,Salaried,3.3,87500.0,0.0,Home,3900000.0,20,9.14,5150000.0,Urban,694,7300.0,75,1,1,0,23000.0,93000.0,94100.0,No,Complete,Yes,,9000013836,ZZZPZ1196Q
+FS-2630,Tara Iyer,Female,31,Married,1,Graduate,Salaried,9.3,100500.0,87000.0,Home,4850000.0,20,8.52,8100000.0,Urban,657,0.0,91,1,4,0,56500.0,311000.0,181000.0,No,Complete,Yes,,9000013973,ZZZPZ1203Q
+FS-2631,Yash Menon,Male,50,Married,0,Graduate,Salaried,4.5,147000.0,0.0,Home,6900000.0,20,9.74,8250000.0,Semiurban,778,0.0,16,0,2,0,45500.0,371000.0,158600.0,No,Complete,Yes,,9000014110,ZZZPZ1210Q
+FS-2632,Nikhil Patil,Male,48,Married,0,Graduate,Government,9.5,50500.0,0.0,Home,2150000.0,20,8.53,3750000.0,Urban,780,0.0,62,1,0,0,12000.0,375000.0,50800.0,No,Complete,Yes,,9000014247,ZZZPZ1217Q
+FS-2633,Ananya Nair,Female,29,Single,0,Graduate,Self-employed,2.7,63000.0,0.0,Vehicle,400000.0,4,12.12,,Semiurban,734,0.0,3,0,2,0,18500.0,660000.0,63300.0,Yes,Complete,,3.0,9000014384,ZZZPZ1224Q
+FS-2634,Imran Patil,Male,34,Married,0,Not Graduate,Salaried,4.5,62000.0,0.0,Home,1500000.0,30,9.59,1900000.0,Urban,754,11400.0,60,0,2,0,20500.0,583000.0,65500.0,Yes,Complete,Yes,,9000014521,ZZZPZ1231Q
+FS-2635,Vikram Das,Male,32,Single,3,Not Graduate,Self-employed,5.6,61500.0,0.0,Home,3550000.0,20,9.14,5250000.0,Semiurban,776,0.0,28,0,0,0,22000.0,417000.0,61500.0,No,Complete,Yes,2.0,9000014658,ZZZPZ1238Q
+FS-2636,Fatima Gupta,Female,44,Married,1,Not Graduate,Salaried,2.1,83000.0,45500.0,Home,3900000.0,20,8.91,5500000.0,Urban,803,0.0,0,0,0,0,50000.0,1190000.0,133300.0,No,Complete,Yes,,9000014795,ZZZPZ1245Q
+FS-2637,Zoya Rao,Female,46,Married,0,Graduate,Salaried,3.4,30500.0,0.0,Home,700000.0,20,9.59,1100000.0,Semiurban,821,0.0,17,0,1,0,7500.0,108000.0,32000.0,Yes,Complete,Yes,,9000014932,ZZZPZ1252Q
+FS-2638,Rohan Thakurr,Male,31,Married,0,Not Graduate,Salaried,3.5,64000,0,Personal,680000,5,12.5,,Semiurban,748,4000,41,0,4,0,17000,150000,63200,No,Complete,,,9000054321,ZZZPZ1259Q
+FS-2639,Meera Menon,Female,50,Married,1,Graduate,Contract,6.6,78000.0,0.0,Home,2950000.0,20,9.59,4500000.0,Urban,717,13800.0,48,1,2,35,31000.0,749000.0,72800.0,No,Complete,Yes,,9000015206,ZZZPZ1266Q
+FS-2640,Joseph Das,Male,40,Married,1,Graduate,Salaried,8.0,100500.0,50000.0,Home,9100000.0,20,9.08,11300000.0,Urban,659,17400.0,69,1,3,35,53000.0,542000.0,139900.0,Yes,Complete,Yes,,9000015343,ZZZPZ1273Q
+FS-2641,Fatima Joshi,Female,44,Single,0,Graduate,Self-employed,8.0,66000.0,0.0,Home,3700000.0,25,9.38,4250000.0,Semiurban,650,0.0,58,1,3,0,19500.0,658000.0,69800.0,Yes,Complete,Yes,5.0,9000015480,ZZZPZ1280Q
+FS-2642,Arjun Khan,Male,32,Single,0,Graduate,Self-employed,3.5,91500.0,0.0,Personal,525000.0,4,12.09,,Urban,773,0.0,53,0,0,0,24500.0,936000.0,98600.0,No,Complete,,6.0,9000015617,ZZZPZ1287Q
+FS-2643,Vikram Das,Male,26,Married,2,Graduate,Salaried,1.4,168500.0,0.0,Home,9850000.0,20,9.1,13000000.0,Urban,744,25700.0,26,0,0,0,45500.0,958000.0,167700.0,No,Complete,Yes,,9000015754,ZZZPZ1294Q
+FS-2644,Dev Bose,Male,30,Married,1,Graduate,Salaried,1.9,62000.0,0.0,Home,1800000.0,25,9.38,2150000.0,Urban,723,10300.0,18,0,1,0,23000.0,648000.0,58900.0,No,Complete,Yes,,9000015891,ZZZPZ1301Q
+FS-2645,Kabir Reddy,Male,49,Married,0,Not Graduate,Salaried,1.8,87000.0,0.0,Home,3150000.0,15,8.64,4450000.0,Rural,716,4900.0,22,0,0,0,31000.0,90000.0,79500.0,No,Pending,Yes,,9000016028,ZZZPZ1308Q
+FS-2646,Sameer Shaikh,Male,30,Single,0,Graduate,Salaried,9.0,47500.0,0.0,Home,1500000.0,20,9.64,1900000.0,Semiurban,774,9900.0,40,0,3,0,13500.0,233000.0,48700.0,Yes,Complete,Yes,,9000016165,ZZZPZ1315Q
+FS-2647,Vikram Bose,Male,35,Married,2,Graduate,Self-employed,6.2,106500.0,0.0,Home,3050000.0,15,9.58,5200000.0,Semiurban,764,0.0,76,0,3,0,36500.0,342000.0,113800.0,Yes,Complete,Yes,2.0,9000016302,ZZZPZ1322Q
+FS-2648,Joseph Patil,Male,42,Married,0,Graduate,Government,8.5,44000.0,16000.0,Home,1700000.0,20,9.7,2250000.0,Semiurban,698,0.0,31,0,1,0,13500.0,94000.0,57700.0,Yes,Complete,Yes,,9000016439,ZZZPZ1329Q
+FS-2649,Kabir Reddy,Male,32,Married,0,Not Graduate,Salaried,11.0,58500.0,33000.0,Home,2450000.0,20,9.41,2950000.0,Rural,799,9300.0,83,0,3,0,22000.0,404000.0,92900.0,No,Complete,Yes,,9000016576,ZZZPZ1336Q
+FS-2650,Zoya Deshmukh,Female,56,Married,0,Not Graduate,Salaried,3.5,93000.0,58000.0,Home,5950000.0,20,9.06,7000000.0,Rural,656,14200.0,83,1,4,62,45500.0,668000.0,158600.0,No,Complete,Yes,,9000016713,ZZZPZ1343Q
+FS-2651,Joseph Nair,Male,36,Married,0,Graduate,Government,3.4,39500.0,0.0,Home,1950000.0,15,9.77,2550000.0,Rural,693,2700.0,66,4,8,95,14500.0,107000.0,36500.0,No,Complete,Yes,,9000016850,ZZZPZ1350Q
+FS-2652,Kabir Thakur,Male,31,Single,3,Not Graduate,Government,10.0,64000.0,0.0,Home,3700000.0,20,8.51,5200000.0,Semiurban,768,10700.0,17,0,4,0,26500.0,119000.0,57900.0,Yes,Complete,Yes,,9000016987,ZZZPZ1357Q
+FS-2653,Joseph Iyer,Male,39,Married,0,Not Graduate,Salaried,1.5,35500.0,20000.0,Home,2400000.0,25,9.17,3550000.0,Semiurban,765,4800.0,59,1,1,0,14000.0,593000.0,50000.0,Yes,Complete,Disputed,,9000017124,ZZZPZ1364Q
+FS-2654,Vikram Nair,Male,36,Married,0,Not Graduate,Salaried,10.5,66500.0,28000.0,Vehicle,1320000.0,5,12.56,,Rural,694,4400.0,99,1,6,35,26000.0,644000.0,99800.0,No,Complete,,,9000017261,ZZZPZ1371Q
+FS-2655,Kavya Iyer,Female,56,Married,3,Not Graduate,Contract,2.3,104000.0,63000.0,Personal,1155000.0,4,13.68,,Semiurban,757,0.0,52,0,0,0,43000.0,255000.0,175200.0,Yes,Complete,,,9000017398,ZZZPZ1378Q
+FS-2656,Arjun Reddy,Male,50,Married,0,Graduate,Contract,3.1,47500.0,30500.0,Vehicle,1000000.0,3,11.37,,Urban,631,3500.0,88,2,2,95,27000.0,461000.0,75800.0,Yes,Complete,,,9000017535,ZZZPZ1385Q
+FS-2657,Meera Bose,Female,27,Single,2,Graduate,Self-employed,6.0,47000.0,0.0,Home,2200000.0,15,8.51,2700000.0,Urban,704,0.0,79,5,5,0,15000.0,49000.0,48300.0,Yes,Complete,Yes,3.0,9000017672,ZZZPZ1392Q
+FS-2658,Vikram Iyer,Male,39,Married,3,Not Graduate,Salaried,1.9,121500.0,79500.0,Personal,1320000.0,3,13.67,,Urban,824,0.0,59,0,0,0,52000.0,209000.0,187600.0,Yes,Complete,,,9000017809,ZZZPZ1399Q
+FS-2659,R Thakur,Male,31,Married,0,Not Graduate,Salaried,3.5,64000,0,Personal,750000,5,12.5,,Semiurban,748,4000,41,0,4,0,17000,150000,63200,Yes,Complete,,,9000054321,ZZZPZ1406Q
+FS-2660,Pooja Iyer,Female,43,Married,0,Not Graduate,Salaried,10.5,91000.0,0.0,Home,3550000.0,20,8.73,6250000.0,Rural,827,16600.0,10,0,1,0,31000.0,247000.0,91900.0,No,Complete,Yes,,9000018083,ZZZPZ1413Q
+FS-2661,Joseph Reddy,Male,45,Married,3,Graduate,Salaried,2.6,47500.0,23500.0,Personal,600000.0,5,11.15,,Semiurban,701,0.0,49,1,4,0,24500.0,467000.0,66800.0,No,Complete,,,9000018220,ZZZPZ1420Q
+FS-2662,Sneha Pillai,Female,31,Single,3,Graduate,Salaried,10.0,93000.0,0.0,Home,2950000.0,20,9.41,3850000.0,Semiurban,767,0.0,14,0,2,0,34000.0,789000.0,95700.0,No,Complete,Yes,,9000018357,ZZZPZ1427Q
+FS-2663,Harsh Iyer,Male,56,Married,3,Graduate,Government,8.7,76500.0,23000.0,Home,3550000.0,20,9.34,5150000.0,Urban,811,0.0,13,0,1,0,22000.0,105000.0,92000.0,Yes,Complete,Yes,,9000018494,ZZZPZ1434Q
+FS-2664,Tejas Reddy,Male,41,Married,1,Graduate,Salaried,0.7,98000.0,60500.0,Home,4300000.0,15,8.8,5250000.0,Semiurban,743,15000.0,29,0,1,0,49500.0,419000.0,154200.0,No,Complete,Yes,,9000018631,ZZZPZ1441Q
+FS-2665,Tejas Nair,Male,27,Single,0,Graduate,Self-employed,5.5,31000.0,0.0,Home,1250000.0,20,9.5,1800000.0,Urban,785,0.0,31,0,2,0,10500.0,267000.0,29700.0,Yes,Complete,Yes,4.0,9000018768,ZZZPZ1448Q
+FS-2666,Divya Kulkarni,Female,35,Married,2,Not Graduate,Self-employed,13.8,55500.0,37500.0,Home,3900000.0,25,9.12,5300000.0,Semiurban,799,0.0,27,0,2,0,37000.0,858000.0,91000.0,Yes,Complete,Yes,3.0,9000018905,ZZZPZ1455Q
+FS-2667,Meera Reddy,Female,51,Single,1,Graduate,Government,13.9,75500.0,65000.0,Home,6200000.0,20,8.71,7900000.0,Semiurban,747,11800.0,38,1,1,0,52500.0,1291000.0,132700.0,Yes,Complete,Yes,,9000019042,ZZZPZ1462Q
+FS-2668,Sameer Bose,Male,56,Married,1,Not Graduate,Salaried,7.7,140000.0,54000.0,Home,10700000.0,30,9.65,13850000.0,Urban,733,30400.0,41,0,2,0,71000.0,1080000.0,183300.0,Yes,Complete,Yes,,9000019179,ZZZPZ1469Q
+FS-2669,Harsh Singh,Male,48,Married,1,Not Graduate,Salaried,13.5,42500.0,0.0,Home,1450000.0,20,9.33,1650000.0,Urban,743,0.0,0,0,2,0,12500.0,163000.0,43300.0,Yes,Complete,Yes,,9000019316,ZZZPZ1476Q
+FS-2670,Fatima Thakur,Female,47,Married,1,Graduate,Government,5.9,75000.0,0.0,Home,1950000.0,15,9.66,2650000.0,Semiurban,772,0.0,42,0,1,0,17000.0,703000.0,72800.0,Yes,Complete,Yes,,9000019453,ZZZPZ1483Q
+FS-2671,Vikram Singh,Male,44,Married,1,Graduate,Salaried,10.7,40000.0,0.0,Vehicle,380000.0,5,11.47,,Urban,782,8500.0,28,0,0,0,12000.0,106000.0,36500.0,No,Pending,,,9000019590,ZZZPZ1490Q
+FS-2672,Priya Patil,Female,55,Married,2,Graduate,Salaried,3.5,78500.0,0.0,Home,4000000.0,15,8.61,6100000.0,Rural,729,9500.0,44,0,0,0,27500.0,815000.0,74600.0,Yes,Complete,Yes,,9000019727,ZZZPZ1497Q
+FS-2673,Vikram Deshmukh,Male,26,Single,1,Graduate,Self-employed,1.4,76500.0,0.0,Home,2000000.0,15,8.49,2500000.0,Rural,772,0.0,8,0,2,0,25000.0,267000.0,70800.0,No,Complete,Yes,4.0,9000019864,ZZZPZ1504Q
+FS-2674,Nikhil Nair,Male,35,Married,0,Graduate,Government,12.4,73500.0,57000.0,Personal,400000.0,4,13.63,,Semiurban,717,10600.0,0,0,4,0,36000.0,429000.0,132600.0,No,Complete,,,9000020001,ZZZPZ1511Q
+FS-2675,Zoya Iyer,Female,32,Single,2,Graduate,Salaried,3.5,86500.0,0.0,Personal,1145000.0,3,12.58,,Semiurban,779,0.0,47,0,1,0,26000.0,748000.0,90800.0,Yes,Complete,,,9000020138,ZZZPZ1518Q
+FS-2676,Meera Fernandes,Female,34,Single,2,Graduate,Government,6.6,107000.0,39500.0,Home,5650000.0,20,8.5,6850000.0,Urban,780,0.0,27,0,2,0,47500.0,1072000.0,136200.0,Yes,Complete,Yes,,9000020275,ZZZPZ1525Q
+FS-2677,Fatima Kulkarni,Female,54,Married,2,Graduate,Salaried,4.5,49000.0,0.0,Home,2550000.0,20,8.86,2900000.0,Urban,797,0.0,16,0,1,0,16500.0,293000.0,44300.0,Yes,Complete,Yes,,9000020412,ZZZPZ1532Q
+FS-2678,Sneha Das,Female,42,Married,2,Graduate,Salaried,5.3,54000.0,0.0,Home,2900000.0,20,9.27,5000000.0,Rural,844,0.0,17,1,1,0,14500.0,90000.0,50600.0,Yes,Complete,Yes,,9000020549,ZZZPZ1539Q
+FS-2679,Imran Singh,Male,55,Married,0,Not Graduate,Salaried,4.8,95000.0,39500.0,Personal,1635000.0,4,15.47,,Urban,744,7000.0,50,0,0,0,55000.0,639000.0,139000.0,Yes,Complete,,,9000020686,ZZZPZ1546Q
+FS-2680,Tara Menon,Female,40,Married,2,Graduate,Salaried,7.3,54000.0,22500.0,Home,3050000.0,30,9.53,4450000.0,Urban,606,8300.0,65,1,7,0,18500.0,318000.0,75300.0,Yes,Complete,Yes,,9000020823,ZZZPZ1553Q

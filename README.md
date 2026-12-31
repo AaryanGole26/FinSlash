@@ -4,8 +4,6 @@
 
 FinSlash reads loan applications from almost any format, checks them against real lending rules, and says approve, decline or send to a person. When the answer is no, it works out the smallest change that would make it a yes. Built by the 3JT Team.
 
-![Applications page](ss/Dashboard.png)
-
 ## What it does
 
 | Feature | What you get |
